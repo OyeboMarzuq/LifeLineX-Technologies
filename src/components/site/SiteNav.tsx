@@ -1,7 +1,6 @@
 import { motion, useScroll, useTransform } from "motion/react";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import logo from "@/assets/lifelinex-logo.jpg.asset.json";
 
 const links = [
   { href: "#mission", label: "Mission" },
@@ -25,7 +24,7 @@ export function SiteNav() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         <a href="#top" className="flex items-center gap-3">
           <img
-            src={logo.url}
+            src="/lifelinex-logo.png"
             alt="LifeLineX Health Technologies logo"
             width={40}
             height={40}

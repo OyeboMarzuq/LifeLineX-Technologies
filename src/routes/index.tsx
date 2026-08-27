@@ -25,7 +25,6 @@ import { Reveal } from "@/components/site/Reveal";
 import { Counter } from "@/components/site/Counter";
 import { Ecg } from "@/components/site/Ecg";
 
-import logo from "@/assets/lifelinex-logo.jpg.asset.json";
 import heroImg from "@/assets/hero-emergency.jpg";
 import familyImg from "@/assets/mission-family.jpg";
 import phoneImg from "@/assets/product-phone.jpg";
@@ -644,7 +643,7 @@ function Contact() {
       <div className="relative mx-auto max-w-5xl px-6 text-center">
         <Reveal>
           <img
-            src={logo.url}
+            src="/lifelinex-logo.png"
             alt="LifeLineX logo"
             width={80}
             height={80}
