@@ -119,7 +119,7 @@ function Hero() {
         <Reveal delay={0.16}>
           <p className="mt-8 max-w-xl text-lg text-muted-foreground">
             LifeLineX Health Technologies Ltd builds the infrastructure that gets money to a
-            hospital bed in hours — not after a week of WhatsApp appeals.
+            hospital bed in hours — not after a week of appeals.
           </p>
         </Reveal>
 
@@ -286,7 +286,7 @@ function Lifeline() {
           </Reveal>
           <Reveal delay={0.12}>
             <p className="text-lg text-muted-foreground">
-              Lifeline replaces the chaos of WhatsApp appeals and unstructured crowdfunding with a
+              Lifeline replaces the chaos of appeals and unstructured crowdfunding with a
               structured, transparent and accountable system. Every campaign is reviewed by our team
               before going live. Every donation is split automatically — straight to the patient's
               verified bank account. No middleman. No delays.
@@ -362,7 +362,7 @@ function CompanyGoals() {
     {
       icon: Target,
       t: "Cut the gap between need and money",
-      d: "Compress the time from diagnosis to a funded bill to hours — not the week a WhatsApp appeal takes.",
+      d: "Compress the time from diagnosis to a funded bill to hours — not the week a appeal takes.",
     },
     {
       icon: ShieldCheck,

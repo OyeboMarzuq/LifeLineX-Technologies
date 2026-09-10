@@ -11,7 +11,7 @@ the descrpition
 
 LifeLineX Health Technologies Ltd is a Nigerian health-tech startup building technology that transforms how people access emergency medical care.
 
-Our flagship product, Lifeline, is a verified medical fundraising platform that replaces the chaos of WhatsApp appeals and unstructured crowdfunding with a structured, transparent, and accountable system. Every campaign is reviewed by our team before going live. Every donation is split automatically — straight to the patient's verified bank account, no middleman, no delays.
+Our flagship product, Lifeline, is a verified medical fundraising platform that replaces the chaos of appeals and unstructured crowdfunding with a structured, transparent, and accountable system. Every campaign is reviewed by our team before going live. Every donation is split automatically — straight to the patient's verified bank account, no middleman, no delays.
 
 
 and some other description you think is best for this comapany 
